@@ -1,0 +1,13 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "currentPercent": 45,
+    "coveredWeight": 50,
+    "gradedAssignments": 2
+  }
+}

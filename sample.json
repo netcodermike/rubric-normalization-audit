@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "name": "Quizzes",
+      "weight": 25,
+      "scores": [
+        [
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "Project",
+      "weight": 25,
+      "scores": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "name": "Exam",
+      "weight": 50,
+      "scores": [
+        [
+          null,
+          40
+        ]
+      ]
+    }
+  ]
+}
