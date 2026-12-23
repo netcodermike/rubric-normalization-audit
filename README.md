@@ -19,3 +19,9 @@ List each score as [earned points, possible points]. Use null for an ungraded sc
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `pendingAssignments`
+
+Count of assignments with null earned points. Zero scores remain graded. Weights and point values must be JSON numbers.
+
+Supply a single JSON object. A surrounding array is rejected even if it contains just one object.
